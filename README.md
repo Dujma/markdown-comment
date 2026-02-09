@@ -20,7 +20,7 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 3. **Select text** to attach a comment — a bubble appears for your note
 4. Hover over highlighted text to see the comment tooltip
 5. Use the **sidebar** to browse all comments and click to navigate
-6. Click **Generate Prompt** to copy an AI-ready prompt to your clipboard
+6. Click **Copy Prompt** to copy an AI-ready prompt to your clipboard
 7. Paste the prompt into your AI tool of choice to apply the feedback
 
 ## Scripts
@@ -40,18 +40,13 @@ Comments are stored as inline CriticMarkup in the Markdown source:
 This is {==highlighted text==}{>>your comment here<<} in the document.
 ```
 
-The **Generate Prompt** button parses all comments and produces a structured prompt like:
+The **Copy Prompt** button copies a prompt to your clipboard like:
 
 ```
-Apply the following feedback to the document below.
-Each item references the exact text to change and what to do.
-
-1. "highlighted text" — your comment here
-2. ...
-
----
-
-<full document with markup stripped>
+I have reviewed the document and added comments using CriticMarkup syntax
+({==highlighted text==}{>>comment<<}).
+Please review the comments, ask if anything is unclear, or implement them
+straightaway if everything is clear.
 ```
 
 You can paste this directly into Claude, ChatGPT, or any LLM to get an updated document.
